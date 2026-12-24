@@ -1,0 +1,33 @@
+{
+  "name": "storyboard-asset-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI for AI video storyboards, HTML timeline scaffolds, prompt-sheet export, and batch OpenAI-compatible image asset generation (HyperFrames, OpenMotion, and Toonflow compatible).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "storyboard-asset-kit": "./bin/storyboard-asset-kit.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-video",
+    "storyboard",
+    "hyperframes",
+    "openmotion",
+    "toonflow",
+    "multimodal",
+    "image-generation",
+    "video-generation",
+    "openai-compatible",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AthrunChen/storyboard-asset-kit.git"
+  },
+  "homepage": "https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=storyboard-asset-kit"
+}
