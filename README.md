@@ -47,3 +47,10 @@ Point `--base-url` (or `OPENAI_BASE_URL` / `AINESTRA_BASE_URL`) at your preferre
 
 - Built as an independent MIT companion CLI targeting public JSON/HTML workflows inspired by open-source video ecosystems (`heygen-com/hyperframes`, `nexu-io/openmotion`, `HBAI-Ltd/Toonflow-app`).
 - MIT License © 2026 AthrunChen
+
+## Related Open-Source Tools
+
+- [ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp) — MCP Server for unified image, video, music, 3D & model catalog tools
+- [ainestra-cli](https://github.com/AthrunChen/ainestra-cli) — Zero-dependency CLI for chat, image, video, music & 3D generation
+- [ai-model-price-bench](https://github.com/AthrunChen/ai-model-price-bench) — Live multi-model pricing comparison, cache-savings estimator & TTFT benchmarker
+- [coding-agent-env-setup](https://github.com/AthrunChen/coding-agent-env-setup) — Unified config generator & env doctor for Claude Code, Codex, OpenCode, CCR, Cline & HyperFrames
