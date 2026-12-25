@@ -69,7 +69,7 @@ test("exportPrompts supports markdown, hyperframes, toonflow, and openmotion tar
 
 test("buildImagePayloads maps aspect ratios to OpenAI-compatible image sizes", () => {
   const sb = createStoryboardTemplate({ template: "explainer", aspect: "1:1" });
-  const payloads = buildImagePayloads(sb, { model: "gpt-image-1" });
+  const payloads = buildImagePayloads(sb, { model: "gpt-image-2.6-sunburst" });
   assert.equal(payloads.length, 3);
   assert.equal(payloads[0].request.size, "1024x1024");
   assert.equal(payloads[0].request.response_format, "b64_json");

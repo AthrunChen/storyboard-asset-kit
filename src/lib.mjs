@@ -325,7 +325,7 @@ export function exportPrompts(sb, target = "markdown") {
 
 export function buildImagePayloads(sb, opts = {}) {
   const dims = ASPECT_DIMENSIONS[sb.aspectRatio] || ASPECT_DIMENSIONS["16:9"];
-  const model = String(opts.model || "gpt-image-1");
+  const model = String(opts.model || "gpt-image-2.6-sunburst");
   return computeTimeline(sb).map((c) => ({
     sceneId: c.id,
     assetFile: c.assetFile,

@@ -40,7 +40,7 @@ Usage:
   storyboard-asset-kit validate <storyboard.json>
   storyboard-asset-kit export-prompts <storyboard.json> [--target markdown|hyperframes|toonflow|openmotion]
   storyboard-asset-kit generate-script --topic "<brief>" [--scenes 4] [--aspect 9:16] [--out storyboard.json] [--offline-demo]
-  storyboard-asset-kit render-assets <storyboard.json> [--model gpt-image-1] [--base-url <url>] [--api-key <key>] [--dry-run]
+  storyboard-asset-kit render-assets <storyboard.json> [--model gpt-image-2.6-sunburst] [--base-url <url>] [--api-key <key>] [--dry-run]
 
 Examples:
   npx -y github:AthrunChen/storyboard-asset-kit init ./demo-video --template launch --aspect 16:9
@@ -131,7 +131,7 @@ async function main() {
       const apiKey = String(flags["api-key"] || process.env.AINESTRA_API_KEY || process.env.OPENAI_API_KEY || "");
       const baseUrl = String(flags["base-url"] || process.env.AINESTRA_BASE_URL || process.env.OPENAI_BASE_URL || DEFAULT_BASE_URL).replace(/\/$/, "");
       if (!apiKey) {
-        console.error("Error: set AINESTRA_API_KEY / OPENAI_API_KEY or pass --offline-demo for key-free template generation.");
+        console.error("Error: set AINESTRA_API_KEY (get key: https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=storyboard-asset-kit) or OPENAI_API_KEY, or pass --offline-demo.");
         process.exitCode = 1;
         return;
       }
@@ -189,14 +189,14 @@ async function main() {
       return;
     }
     const baseUrl = String(flags["base-url"] || process.env.AINESTRA_BASE_URL || process.env.OPENAI_BASE_URL || DEFAULT_BASE_URL).replace(/\/$/, "");
-    const payloads = buildImagePayloads(sb, { model: flags.model || "gpt-image-1" });
+    const payloads = buildImagePayloads(sb, { model: flags.model || "gpt-image-2.6-sunburst" });
     if (flags["dry-run"]) {
       console.log(JSON.stringify({ endpoint: `${baseUrl}/images/generations`, count: payloads.length, payloads }, null, 2));
       return;
     }
     const apiKey = String(flags["api-key"] || process.env.AINESTRA_API_KEY || process.env.OPENAI_API_KEY || "");
     if (!apiKey) {
-      console.error("Error: set AINESTRA_API_KEY / OPENAI_API_KEY or pass --dry-run.");
+      console.error("Error: set AINESTRA_API_KEY (get key: https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=storyboard-asset-kit) or OPENAI_API_KEY, or pass --dry-run.");
       process.exitCode = 1;
       return;
     }
